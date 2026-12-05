@@ -1,0 +1,13 @@
+# Secrets — never commit a real key (see .env.example)
+.env
+
+# Generated memos (the curated sample lives in examples/)
+output/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+*.swp
